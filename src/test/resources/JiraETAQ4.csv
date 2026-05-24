@@ -1,0 +1,39 @@
+JiraId,Title,Status,Assignee,QA_Assignee
+LG-13529,Fleet Vendor Master,Selected for Development,Robert Jenifer Vilbert,null
+HOMER-8055,Bulk One time Pricing Data Upload by Finance user,To Do,Swagato,null
+HOMER-8077,Error reason against rule in Upload history,IN_REVIEW,Kumar Saumik,null
+HOMER-8112,Shein Integration,Dev In Progress,Hussain Aljassim,null
+LG-12379,Record Shipment Readiness and Pull Completion,IN_REVIEW,Prathamesh Wagh,null
+LG-12599,Trip Creation with Fleet Vendor Selection,Selected for Development,Robert Jenifer Vilbert,null
+LG-12830,Migrating Role Master - React,IN_REVIEW,akshay.v,gautam.k
+LG-13048,Changing Fleet Vendor and Vehicle post Trip creation,Selected for Development,Robert Jenifer Vilbert,gautam.k
+LG-13568,Cleanup of FM Tasks,Dev In Progress,Robert Jenifer Vilbert,gautam.k
+LG-13701,{Logistiq App} Remember Me Option on Login Screen,Dev In Progress,Saurabh Chandwani,gautam.k
+HOMER-7717,Separating the DB for Pricing Masters and Calculated Revenue,Dev In Progress,Avinash Kumar,Mohammed Asif HOMER
+LG-13506,Changes in Location Onboarding : Multi-trip usecase,Dev In Progress,Nishant Sharma,gautam.k
+LG-12082,[TechStory] FM Migration Phase 2,Dev In Progress,Robert Jenifer Vilbert,Priya Singh
+LG-13690,Integration of RM for Trimming of Track URL in SMS Communication,Dev In Progress,Suyash Porchattiwar,Priya Singh
+LG-13592,Retrigger for Loading Failed orders in EFU,Selected for Development,Robert Jenifer Vilbert,Priya Singh
+LG-13693,{HnB} Capturing and Displaying Delivery Instructions,Dev In Progress,Saurabh Chandwani,Priya Singh
+HOMER-7227,Linking of accounts for Salla and Zid sellers,Dev In Progress,SUBODH KUMAR,Keerthana
+HOMER-6357,Pricing Module | Shipment Charges - OLM Charges and CP+ Platform Charges,IN_REVIEW,Avinash Kumar,Keerthana
+LG-13695,{HnB} Delivery Type Dropdown in the LM App,Dev In Progress,Saurabh Chandwani,himanshu chaudhary
+LG-13530,Fleet Allocation Engine,Selected for Development,Robert Jenifer Vilbert,himanshu chaudhary
+LG-13652,Semantic Sort Code Model,Dev In Progress,Abhishek Kumar Singh,himanshu chaudhary
+LG-13531,Vehicle Type Master Enhancements,Selected for Development,Robert Jenifer Vilbert,himanshu chaudhary
+LG-12242,Loss Damage Product Capability,Dev In Progress,Suyash Porchattiwar,gautam.k
+HOMER-7024,System Retry Mechanism for Client specific intervals & no. of retries to be pushed,To Do,Avinash Kumar,Keerthana
+HOMER-8074,Rules reduction through IN operator,Dev In Progress,Suyash Gupta,Keerthana
+LG-9825,Refund AWB on C1 on KAM User,Dev In Progress,Kumar Saumik,Keerthana
+HOMER-8022,LT feedback on SME app - P1,Dev In Progress,Swagato,Keerthana
+LG-12601,Trip creation with Adhoc Vehicle number at runtime,Selected for Development,Robert Jenifer Vilbert,Keerthana
+LG-12600,Email notification to vendor post trip allocation,Selected for Development,Robert Jenifer Vilbert,Priya Singh
+LG-12247,Redis cache for Slot (rSlot),IN_REVIEW,Robert Jenifer Vilbert,Priya Singh
+LG-13532,Vehicle Master Enhancements,Selected for Development,Robert Jenifer Vilbert,Priya Singh
+LG-13533,Fleet vendor and Vehicle Type mapping,Selected for Development,Robert Jenifer Vilbert,Priya Singh
+LG-13534,Fleet Vendor Contract Master,Selected for Development,Robert Jenifer Vilbert,Priya Singh
+LG-12828,Migrating Location Master - React,IN_REVIEW,akshay.v,gautam.k
+LG-12827,Migrating User Master - React,IN_REVIEW,akshay.v,gautam.k
+HOMER-7636,Handling Cloudflare Outage - Order Booking,Dev In Progress,mohan,Mohammed asif Logistiq
+HOMER-7653,Salla Ship integration status updates,Dev In Progress,Hussain Aljassim,Mohammed asif Logistiq
+HOMER-7230,Cancel order functionality in Seller App,To Do,SUBODH KUMAR,Keerthana

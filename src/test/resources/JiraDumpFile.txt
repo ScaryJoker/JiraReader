@@ -1,0 +1,85 @@
+ Logistiq Master (Vehicle & vehicle type)
+
+LG-11059: Holiday Master
+QA TESTING
+ 
+
+LG-11058: Restricted Area Master
+QA TESTING
+ 
+
+LG-11057: Item Volume Master
+QA IN PROGRESS
+ 
+
+LG-11056: Item fixing time Master
+QA IN PROGRESS
+ 
+
+LG-12830: Migrating Role Master - React
+QA TESTING
+ 
+
+LG-12828: Migrating Location Master - React
+QA TESTING
+ 
+
+LG-12827: Migrating User Master - React
+QA TESTING
+ 
+
+LG-12829: Migrating Company Master - React
+QA TESTING
+ 
+
+LG-12831: Migrating Vehicle Master - React & Java
+QA TESTING
+ 
+
+LG-12832: Migrating Vehicle Type Master - React & Java
+QA TESTING
+ 
+
+LG-12833: Migrate Bag Route Master - React & ?
+QA TESTING
+ 
+
+LG-12834: Migrate Bag Rule Master - React & ?
+QA TESTING
+ 
+
+LG-12835: Migrate Vendor Master - React
+QA TESTING
+ 
+
+LG-12837: Migrating Sort Code Master - React
+QA TESTING
+ 
+
+LG-12836: Migrating Trip Route Master - React
+QA TESTING
+ 
+
+LG-12838: Migrating Connection Master - React
+QA TESTING
+ 
+
+LG-12839: Migrating Trip Route Master - React
+IN_REVIEW
+ 
+
+LG-12840: Migrating User Persona - React
+QA TESTING
+ 
+
+LG-12841: Migrating Area Master - React
+QA TESTING
+ 
+
+LG-12845: Migrating Logistiq Platform - Area Master - React
+QA TESTING
+ 
+
+LG-14017: [FE] Linking of all master react into flutter
+QA TESTING
+ 
